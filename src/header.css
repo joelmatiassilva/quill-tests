@@ -1,0 +1,128 @@
+.app-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 0 16px;
+}
+
+.header-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 56px;
+}
+
+.doc-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+.doc-title-input {
+  font-size: 18px;
+  border: none;
+  outline: none;
+  flex: 1;
+  max-width: 400px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: transparent;
+}
+
+.doc-title-input:hover  { background: #f1f3f4; }
+.doc-title-input:focus  { background: #e8f0fe; }
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.btn-share {
+  background: #1a73e8;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-share:hover { background: #1557b0; }
+
+.btn-icon {
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 18px;
+  color: #444;
+}
+
+.btn-icon:hover { background: #f1f3f4; }
+
+.header-menu {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 32px;
+}
+
+.menu-item {
+  padding: 4px 10px;
+  font-size: 13px;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #444;
+  user-select: none;
+}
+
+.menu-item:hover { background: #f1f3f4; }
+
+.menu-divider {
+  width: 1px;
+  height: 18px;
+  background: #e0e0e0;
+  margin: 0 6px;
+  align-self: center;
+}
+
+.menu-item--feature {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: transparent;
+  border: none;
+  font-family: inherit;
+  font-size: 13px;
+  color: #444;
+  cursor: pointer;
+}
+
+.menu-item--feature:hover {
+  background: #f3f0ff;
+  color: #7C3AED;
+}
+
+.menu-item--active {
+  background: #ede9fe !important;
+  color: #7C3AED !important;
+  font-weight: 600;
+}
+
+.status-bar {
+  font-size: 12px;
+  color: #5f6368;
+  padding: 2px 8px 6px;
+}

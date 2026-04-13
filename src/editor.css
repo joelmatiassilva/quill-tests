@@ -1,0 +1,47 @@
+/* Quill toolbar — fixed below the app header */
+.ql-toolbar.ql-snow {
+  position: fixed;
+  top: 112px;
+  left: 0;
+  right: 340px; /* leaves room for the chat panel */
+  z-index: 99;
+  background: #fff;
+  border: none;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 6px 24px;
+}
+
+.editor-area {
+  flex: 1;
+  padding: 40px 0 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.page {
+  background: #fff;
+  width: 816px;
+  min-height: 1056px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .2);
+  margin-bottom: 20px;
+}
+
+/* Remove Quill's own borders inside the page */
+.ql-container.ql-snow {
+  border: none;
+  font-size: 11pt;
+  font-family: Arial, sans-serif;
+}
+
+.ql-editor {
+  padding: 72px 96px;
+  min-height: 1056px;
+  line-height: 1.5;
+}
+
+.ql-editor.ql-blank::before {
+  left: 96px;
+  color: #bbb;
+  font-style: normal;
+}
